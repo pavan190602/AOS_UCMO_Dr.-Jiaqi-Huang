@@ -1,0 +1,71 @@
+1. Assume count is a variable name, which of the following operations is atomic?
+A) count++
+B) count--
+C) both of the above
+D) none of the above
+
+Ans: None
+
+
+2. Which of the following is true for race condition?
+A) race condition occurs where several processes access and manipulate the
+same data concurrently
+B) when race condition occurs, the outcome of the execution depends on the
+particular order in which the access takes place
+C) both of the above
+D) none of the above
+
+Ans: Both
+
+3. In _________, the process requests permission to access and modify
+variables shared with others.
+A) entry section
+B) critical section
+C) exit section
+D) remainder section
+
+Ans: entry section
+
+4. Which of the following critical-section problem’s requirements ensures only
+one process is active in its critical section at a time?
+A) mutual exclusion
+B) progress
+C) bounded waiting
+D) none of the above
+
+Ans:Mutual exclu 
+
+5.Which of the following indicates that Pi can enter the critical section in
+Peterson’s solution?
+A) flag[j] == false or turn == i
+B) flag[j] == true or turn == i
+C) flag[j] == false or turn == j
+D) flag[j] == true and turn == j
+
+Ans:1
+
+6. Which of the following is not true about test_and_set instruction?
+A) It is a hardware instruction
+B) It is executed atomically
+C) Returns the original value of passed parameter
+D) Returns the new value of passed parameter
+E) Set the new value of passed parameter to “TRUE”
+
+Ans:D
+
+7. When mutex lock is implemented as a binary semaphore, what should its
+value be initialized to be?
+A) 0
+B) 1
+C) -1
+D) none of the above
+
+Ans: B
+
+8. The counting semaphore is initialized to ___________.
+A) 0
+B) 1
+C) the number of resources available
+D) none of the above
+
+Ans: C
